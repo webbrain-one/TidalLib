@@ -24,6 +24,8 @@ PM> Install-Package TidalLib
 ```c#
 //login by email and password
 (string msg1, LoginKey key1) = await Client.Login("xxxx@xx.com", "xxxxxx");
+//set your api key (advanced client setting, overrides the default key)
+key1.APIKey = "your_api_key";
 //login by your accesstoken
 (string msg2, LoginKey key2) = await Client.Login("your_accctoken");
 ```

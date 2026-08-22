@@ -18,6 +18,7 @@ namespace TidalLib
         public string AccessToken { get; set; }
         public string RefreshToken { get; set; }
         public string ExpiresIn { get; set; }
+        public string APIKey { get; set; }
         public HttpHelper.ProxyInfo Proxy { get; set; }
     }
 
